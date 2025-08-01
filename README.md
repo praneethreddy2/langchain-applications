@@ -26,7 +26,7 @@ langchain-applications/
 -  LLM agents with memory and tool usage
 -  Chains for summarization, QA, and document parsing
 -  RAG pipelines from scratch
-- ⚙ API-based model calls: Groq and Hugging Face
+-  API-based model calls: Groq and Hugging Face
 -  Web-ready integrations using Flask
 
 ---
@@ -46,7 +46,3 @@ More to be added...
 
 ---
 
-
----
-
-## 🌟 If you find this helpful, give a ⭐ to support the work!
