@@ -1,0 +1,7 @@
+fastapi
+langchain
+langserve
+langchain-google-genai
+sse-starlette
+pydantic
+uvicorn
